@@ -20,7 +20,7 @@ function Register() {
 
   const registerUser = (e)=>{
     e.preventDefault()
-    axios.post("http://localhost:8080/register",{name:registerForm.name,email:registerForm.email,password:registerForm.password})
+    axios.post("https://employee-hub-cgy3.onrender.com/register",{name:registerForm.name,email:registerForm.email,password:registerForm.password})
     .then((response)=>{
       console.log(response.data)
       alert("Registration Successful")
